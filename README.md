@@ -8,6 +8,7 @@ I make games and mods at Overtime Forge. I’m interested in how small design ch
 | --- | --- | --- |
 | [The Forgotten Railway](case-studies/the-forgotten-railway.md) | Using a landmark to invite exploration without a quest marker | Unity |
 | [Thunderstorm Club](case-studies/thunderstorm-club.md) | Making the cost and next step of a first race easy to understand | Godot |
+| [Blade & Sorcery modding](case-studies/blade-and-sorcery-modding.md) | Porting a fan map and integrating weapon spawning and combat waves | Blade & Sorcery SDK |
 
 Both games are in development. This portfolio contains case studies and early captures, not game source or downloads.
 
